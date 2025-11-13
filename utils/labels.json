@@ -1,0 +1,9 @@
+{
+  "classes": [
+    "carton",
+    "vidrio",
+    "metal",
+    "papel",
+    "plastico"
+  ]
+}
